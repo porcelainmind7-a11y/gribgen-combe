@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" preserveAspectRatio="none" viewBox="23 98 314 130">
+  <g transform="translate(-8.299 -3.265) scale(1.0884)">
+    <path d="M26 129 35 134 45 139 54 144 64 147 74 151 83 154 93 157 103 159 114 160 124 162 135 162 146 163 157 163 169 162 181 161 193 160 205 158 218 155 231 152 245 149 259 145 274 141 289 137 304 132 320 126 320 126 306 133 291 140 277 146 263 151 249 156 236 160 222 163 209 166 196 169 183 170 170 172 158 172 146 172 134 171 123 170 111 169 100 166 90 163 80 160 70 156 60 152 51 147 42 141 34 135 26 129Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M64 154l-16 32L75 154Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M76 158l-14 44L87 158Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M88 162l-12 35L99 162Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M101 164l-9 27L112 164Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M114 166l-7 40L125 166Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M127 167l-5 32L138 167Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M141 168l-2 46L152 168Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M155 168l0 39L166 168Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M170 167l2 33L181 167Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M185 165l5 27L196 165Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M200 163l8 42L211 163Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M216 160l10 37L227 160Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M233 156l14 33L244 156Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M251 151l17 30L262 151Z" fill="#050505" fill-rule="evenodd"/>
+    <path d="M26 129 35 134 45 139 54 144 64 147 74 151 83 154 93 157 103 159 114 160 124 162 135 162 146 163 157 163 169 162 181 161 193 160 205 158 218 155 231 152 245 149 259 145 274 141 289 137 304 132 320 126 320 126 306 133 291 140 277 146 263 151 249 156 236 160 222 163 209 166 196 169 183 170 170 172 158 172 146 172 134 171 123 170 111 169 100 166 90 163 80 160 70 156 60 152 51 147 42 141 34 135 26 129Z" fill="none" stroke="#050505" stroke-width="9"/>
+  </g>
+</svg>

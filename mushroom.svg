@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" preserveAspectRatio="none">
+  <g transform="translate(46 -111) rotate(0) scale(0.9)">
+    <g>
+      <path d="M109 306 Q117 292 211 229 C285 180 317 152 372 172 L485 228 C507 240 569 259 565 279 Q560 301 506 302 L500 445 Q480 456 463 449 Q479 327 462 335 L454 369 Q461 485 454 498 Q449 506 429 504 L417 469 Q437 574 449 598 L369 600 C356 588 357 507 346 510 L337 601 L266 601 Q263 589 282 506 L284 463 L275 512 Q244 510 246 489 L241 348 L227 340 Q229 399 241 450 Q216 453 201 436 Q194 417 191 315 Q121 331 109 306Z" fill="#080808" stroke="#080808" stroke-width="1"/>
+      <g transform="translate(294 322) rotate(7) scale(1)">
+        <g class="blink">
+          <ellipse rx="52" ry="50" fill="white"/>
+          <g transform="translate(-2 -2) rotate(0) scale(1)">
+            <g class="pupil">
+              <ellipse rx="36" ry="32" fill="#060606"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(409 326) rotate(-6) scale(1)">
+        <g class="blink">
+          <ellipse rx="52" ry="50" fill="white"/>
+          <g transform="translate(-2 -2) rotate(0) scale(1)">
+            <g class="pupil">
+              <ellipse rx="36" ry="32" fill="#060606"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

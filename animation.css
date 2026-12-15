@@ -1,0 +1,373 @@
+/* Общая пауза сохраняет текущий кадр. */
+body:has(#stop:checked) .poster *,
+body:has(#stop:checked) .poster *::before,
+body:has(#stop:checked) .poster *::after {
+  animation-play-state: paused !important;
+}
+
+/* Два одинаковых фрагмента образуют бесшовную строку. */
+.track { animation: scroll-left 12s linear infinite; }
+.outro .track { animation-duration: 13s; }
+@keyframes scroll-left {
+  to { transform: translateX(-50%); }
+}
+
+/* Рентген */
+.letter { transform-origin: center; transform-box: fill-box; animation: stretch 4s infinite ease-in-out; }
+.film { animation: scan 5s ease-in-out infinite alternate; }
+.beam { animation: beam 5s ease-in-out infinite alternate; }
+.scanner:has(:checked) .film { animation: none; }
+.scanner:has(:checked) .beam { animation: none; top: 99%; }
+.blink { animation: blink 4.7s infinite; }
+.pupil { animation: gaze 5s infinite; }
+@keyframes scan {
+  0%, 12% { clip-path: inset(0 0 100%); }
+  80%, 100% { clip-path: inset(0); }
+}
+@keyframes beam {
+  0%, 12% { top: 0; }
+  80%, 100% { top: 99.5%; }
+}
+
+/* Микроструктуры */
+.fan img { transform-origin: 21% 74%; animation: openfan 6s ease-in-out alternate infinite; }
+.fan:has(:checked) img { animation-duration: 1s; }
+.nerve:has(:checked) path { stroke-dasharray: 12 4; animation: signal 1s linear infinite; }
+.fibres img { animation: drift 4s infinite alternate ease-in-out; }
+.fibres:has(:checked) img { filter: invert(1); }
+.brain path[stroke] { stroke-dasharray: 240 14; animation: fire 5s linear infinite; }
+.brain:has(:checked) path[stroke] { stroke: var(--blue); animation-duration: 1s; }
+.iris circle:nth-last-child(-n+2) { transform-origin: 200px 190px; animation: dilate 3s ease-in-out infinite alternate; }
+.iris:has(:checked) circle:last-child { animation: none; transform: scale(2); }
+.rhythm svg > * { transform-origin: 50% 50%; animation: wave 2s infinite alternate; }
+.rhythm:has(:checked) svg > * { animation-duration: .42s; }
+
+/* Дыхание и сердцебиение */
+.flex { animation: spread 3s ease-in-out alternate infinite; }
+.ribs:has(:checked) .flex { animation-duration: 1s; }
+.air svg { transform-origin: 50% 30%; animation: air 3s alternate ease-in-out infinite; }
+.air:has(:checked) svg, .poster:has(.air :checked) .flex { animation-play-state: paused; }
+.air:has(:checked) path { stroke: var(--lime); stroke-dasharray: 35 4; animation: signal 1s linear infinite; }
+.inhale span { animation: breathe 3s alternate ease-in-out infinite; }
+.inhale span + span { animation-direction: alternate-reverse; }
+.beat { animation: pulse var(--tempo) infinite; }
+.pulse b { animation: dub var(--tempo) infinite; }
+.pulse b + b { animation-name: lub; }
+.pulse img { animation: electro var(--tempo) linear infinite; }
+.thump:has(:checked) .heart svg > path { stroke: var(--lime); stroke-dasharray: 6 6; animation: signal .57s linear infinite; }
+.signal path:last-child { animation: ping 3s infinite; }
+.signal:has(:checked) path:nth-child(2) { animation: ping 1s infinite; }
+.signal:has(:checked) path:first-child { fill: white; }
+.sway { animation: sway 3s infinite alternate ease-in-out; }
+.bubble { animation: rise 3s infinite ease-in; }
+.belly:has(:checked) .bubble { animation-duration: .78s; }
+.belly:has(:checked) .sway { animation: tilt 2.4s ease-in-out infinite; }
+.belly:has(:checked) .sway > path:nth-child(2) { animation: slosh 2.4s ease-in-out infinite; }
+
+/* Покадровое моргание */
+.eye img { opacity: 0; animation: 4.8s steps(1, end) infinite; }
+.eye:has(:checked) img { animation-duration: 9.6s; }
+.eye img:nth-of-type(1) { animation-name: frame0; }
+.eye img:nth-of-type(2) { animation-name: frame1; }
+.eye img:nth-of-type(3) { animation-name: frame2; }
+.eye img:nth-of-type(4) { animation-name: frame3; }
+.eye img:nth-of-type(5) { animation-name: frame4; }
+.eye img:nth-of-type(6) { animation-name: frame5; }
+.eye img:nth-of-type(7) { animation-name: frame6; }
+
+/* Фазы движения */
+@keyframes stretch {
+  15% { transform: scaleY(.66) skewX(-5deg); fill: #244bff; }
+  35% { transform: none; }
+}
+
+@keyframes blink {
+  0%,12%,16%,100% { transform: none; }
+  14% { transform: scaleY(.06); }
+}
+
+@keyframes gaze {
+  0%,20%,100% { transform: none; }
+  9%,12% { transform: translateX(10px); }
+}
+
+@keyframes pulse {
+  15%,39% { transform: scale(1.13); }
+  26%,53% { transform: scale(1); }
+}
+
+@keyframes air {
+  to { transform: scale(1.19) translateY(-3%); }
+}
+
+@keyframes breathe {
+  to { letter-spacing: .35cqw; transform: scaleY(1.22); }
+}
+
+@keyframes sway {
+  to { transform: rotate(6deg) translateX(10px); }
+}
+
+@keyframes rise {
+  to { transform: translateY(-110px); opacity: 0; }
+}
+
+@keyframes signal {
+  to { stroke-dashoffset: -24; }
+}
+
+@keyframes tilt {
+  25% { transform: rotate(-24deg); }
+  75% { transform: rotate(12deg); }
+}
+
+@keyframes slosh {
+  25% { transform: translateY(-13px) skewY(10deg); }
+  75% { transform: translateY(-15px) skewY(-9deg); }
+}
+
+@keyframes openfan {
+  from { transform: scale(1.65); }
+  to { transform: rotate(10deg) scale(1.65); }
+}
+
+@keyframes drift {
+  from { transform: scale(1.4) translateX(-10%); }
+  to { transform: scale(1.4) translateX(10%); }
+}
+
+@keyframes fire {
+  to { stroke-dashoffset: -254; }
+}
+
+@keyframes dilate {
+  to { transform: scale(.62); }
+}
+
+@keyframes wave {
+  to { transform: scaleY(.28); }
+}
+
+@keyframes spread {
+  to { transform: scaleX(.66) translateY(9px); }
+}
+
+@keyframes ping {
+  50% { fill: #153eff; }
+  75% { fill: #aaff00; }
+}
+
+@keyframes dub {
+  15% { transform: scale(1.13); color: #5410d0; }
+  0%,30%,100% { transform: none; color: black; }
+}
+
+@keyframes lub {
+  39% { transform: scale(1.13); color: #5410d0; }
+  24%,54%,100% { transform: none; color: black; }
+}
+
+@keyframes electro {
+  0% { clip-path: inset(0 0 0 95%); }
+  55%,86% { clip-path: inset(0); }
+  100% { clip-path: inset(0 100% 0 0); }
+}
+
+@keyframes frame0 {
+  0.0000% { opacity: 1; }
+  4.1667% { opacity: 1; }
+  8.3333% { opacity: 1; }
+  12.5000% { opacity: 0; }
+  16.6667% { opacity: 0; }
+  20.8333% { opacity: 1; }
+  25.0000% { opacity: 0; }
+  29.1667% { opacity: 0; }
+  33.3333% { opacity: 0; }
+  37.5000% { opacity: 0; }
+  41.6667% { opacity: 0; }
+  45.8333% { opacity: 0; }
+  50.0000% { opacity: 1; }
+  54.1667% { opacity: 0; }
+  58.3333% { opacity: 0; }
+  62.5000% { opacity: 1; }
+  66.6667% { opacity: 1; }
+  70.8333% { opacity: 1; }
+  75.0000% { opacity: 0; }
+  79.1667% { opacity: 0; }
+  83.3333% { opacity: 0; }
+  87.5000% { opacity: 0; }
+  91.6667% { opacity: 0; }
+  95.8333% { opacity: 1; }
+}
+
+@keyframes frame1 {
+  0.0000% { opacity: 0; }
+  4.1667% { opacity: 0; }
+  8.3333% { opacity: 0; }
+  12.5000% { opacity: 1; }
+  16.6667% { opacity: 1; }
+  20.8333% { opacity: 0; }
+  25.0000% { opacity: 0; }
+  29.1667% { opacity: 0; }
+  33.3333% { opacity: 0; }
+  37.5000% { opacity: 0; }
+  41.6667% { opacity: 0; }
+  45.8333% { opacity: 0; }
+  50.0000% { opacity: 0; }
+  54.1667% { opacity: 0; }
+  58.3333% { opacity: 0; }
+  62.5000% { opacity: 0; }
+  66.6667% { opacity: 0; }
+  70.8333% { opacity: 0; }
+  75.0000% { opacity: 0; }
+  79.1667% { opacity: 0; }
+  83.3333% { opacity: 0; }
+  87.5000% { opacity: 0; }
+  91.6667% { opacity: 0; }
+  95.8333% { opacity: 0; }
+}
+
+@keyframes frame2 {
+  0.0000% { opacity: 0; }
+  4.1667% { opacity: 0; }
+  8.3333% { opacity: 0; }
+  12.5000% { opacity: 0; }
+  16.6667% { opacity: 0; }
+  20.8333% { opacity: 0; }
+  25.0000% { opacity: 0; }
+  29.1667% { opacity: 0; }
+  33.3333% { opacity: 0; }
+  37.5000% { opacity: 0; }
+  41.6667% { opacity: 0; }
+  45.8333% { opacity: 0; }
+  50.0000% { opacity: 0; }
+  54.1667% { opacity: 1; }
+  58.3333% { opacity: 1; }
+  62.5000% { opacity: 0; }
+  66.6667% { opacity: 0; }
+  70.8333% { opacity: 0; }
+  75.0000% { opacity: 0; }
+  79.1667% { opacity: 0; }
+  83.3333% { opacity: 0; }
+  87.5000% { opacity: 0; }
+  91.6667% { opacity: 0; }
+  95.8333% { opacity: 0; }
+}
+
+@keyframes frame3 {
+  0.0000% { opacity: 0; }
+  4.1667% { opacity: 0; }
+  8.3333% { opacity: 0; }
+  12.5000% { opacity: 0; }
+  16.6667% { opacity: 0; }
+  20.8333% { opacity: 0; }
+  25.0000% { opacity: 1; }
+  29.1667% { opacity: 0; }
+  33.3333% { opacity: 0; }
+  37.5000% { opacity: 0; }
+  41.6667% { opacity: 0; }
+  45.8333% { opacity: 1; }
+  50.0000% { opacity: 0; }
+  54.1667% { opacity: 0; }
+  58.3333% { opacity: 0; }
+  62.5000% { opacity: 0; }
+  66.6667% { opacity: 0; }
+  70.8333% { opacity: 0; }
+  75.0000% { opacity: 1; }
+  79.1667% { opacity: 0; }
+  83.3333% { opacity: 0; }
+  87.5000% { opacity: 0; }
+  91.6667% { opacity: 1; }
+  95.8333% { opacity: 0; }
+}
+
+@keyframes frame4 {
+  0.0000% { opacity: 0; }
+  4.1667% { opacity: 0; }
+  8.3333% { opacity: 0; }
+  12.5000% { opacity: 0; }
+  16.6667% { opacity: 0; }
+  20.8333% { opacity: 0; }
+  25.0000% { opacity: 0; }
+  29.1667% { opacity: 1; }
+  33.3333% { opacity: 0; }
+  37.5000% { opacity: 0; }
+  41.6667% { opacity: 0; }
+  45.8333% { opacity: 0; }
+  50.0000% { opacity: 0; }
+  54.1667% { opacity: 0; }
+  58.3333% { opacity: 0; }
+  62.5000% { opacity: 0; }
+  66.6667% { opacity: 0; }
+  70.8333% { opacity: 0; }
+  75.0000% { opacity: 0; }
+  79.1667% { opacity: 1; }
+  83.3333% { opacity: 0; }
+  87.5000% { opacity: 1; }
+  91.6667% { opacity: 0; }
+  95.8333% { opacity: 0; }
+}
+
+@keyframes frame5 {
+  0.0000% { opacity: 0; }
+  4.1667% { opacity: 0; }
+  8.3333% { opacity: 0; }
+  12.5000% { opacity: 0; }
+  16.6667% { opacity: 0; }
+  20.8333% { opacity: 0; }
+  25.0000% { opacity: 0; }
+  29.1667% { opacity: 0; }
+  33.3333% { opacity: 1; }
+  37.5000% { opacity: 0; }
+  41.6667% { opacity: 1; }
+  45.8333% { opacity: 0; }
+  50.0000% { opacity: 0; }
+  54.1667% { opacity: 0; }
+  58.3333% { opacity: 0; }
+  62.5000% { opacity: 0; }
+  66.6667% { opacity: 0; }
+  70.8333% { opacity: 0; }
+  75.0000% { opacity: 0; }
+  79.1667% { opacity: 0; }
+  83.3333% { opacity: 0; }
+  87.5000% { opacity: 0; }
+  91.6667% { opacity: 0; }
+  95.8333% { opacity: 0; }
+}
+
+@keyframes frame6 {
+  0.0000% { opacity: 0; }
+  4.1667% { opacity: 0; }
+  8.3333% { opacity: 0; }
+  12.5000% { opacity: 0; }
+  16.6667% { opacity: 0; }
+  20.8333% { opacity: 0; }
+  25.0000% { opacity: 0; }
+  29.1667% { opacity: 0; }
+  33.3333% { opacity: 0; }
+  37.5000% { opacity: 1; }
+  41.6667% { opacity: 0; }
+  45.8333% { opacity: 0; }
+  50.0000% { opacity: 0; }
+  54.1667% { opacity: 0; }
+  58.3333% { opacity: 0; }
+  62.5000% { opacity: 0; }
+  66.6667% { opacity: 0; }
+  70.8333% { opacity: 0; }
+  75.0000% { opacity: 0; }
+  79.1667% { opacity: 0; }
+  83.3333% { opacity: 1; }
+  87.5000% { opacity: 0; }
+  91.6667% { opacity: 0; }
+  95.8333% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .poster *, .pause { animation: none !important; transition: none; }
+  .eye img:first-of-type { opacity: 1; }
+  .eye:has(:checked) img:first-of-type { opacity: 0; }
+  .eye:has(:checked) img:nth-of-type(2) { opacity: 1; }
+  .film { visibility: hidden; }
+  .scanner:has(:checked) .film { visibility: visible; }
+  .beam { display: none; }
+}

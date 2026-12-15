@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-hidden="true">
+  <g transform="translate(250 250) rotate(9) scale(0.94)">
+    <g class="sway">
+      <path d="M-60 -216H60V-144L160 -90V168L128 200H-128L-160 168V-90L-60 -144Z" fill="#030305" stroke="#fff" stroke-width="8"/>
+      <path d="M-146 -36Q-90 -80 0 -38T146 -36V161L120 188H-120L-146 161Z" fill="#aaff00" stroke="#aaff00" stroke-width="2"/>
+      <g class="bubble" style="animation-delay:-0.0s">
+        <circle cx="-4" cy="141" r="11" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-0.21s">
+        <circle cx="98" cy="111" r="15" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-0.42s">
+        <circle cx="-5" cy="99" r="14" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-0.63s">
+        <circle cx="-119" cy="168" r="17" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-0.84s">
+        <circle cx="-12" cy="126" r="16" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-1.05s">
+        <circle cx="-12" cy="148" r="12" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-1.26s">
+        <circle cx="28" cy="55" r="9" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-1.47s">
+        <circle cx="-31" cy="145" r="7" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-1.68s">
+        <circle cx="91" cy="91" r="7" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-1.89s">
+        <circle cx="-26" cy="129" r="12" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-2.1s">
+        <circle cx="-120" cy="166" r="5" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-2.31s">
+        <circle cx="88" cy="126" r="11" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-2.52s">
+        <circle cx="-45" cy="150" r="8" fill="#030305"/>
+      </g>
+      <g class="bubble" style="animation-delay:-2.73s">
+        <circle cx="34" cy="113" r="9" fill="#030305"/>
+      </g>
+    </g>
+  </g>
+</svg>
